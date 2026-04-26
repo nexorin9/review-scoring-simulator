@@ -1,0 +1,12 @@
+{
+  "clauseLibraryPath": "./data/clause-library.json",
+  "materialsPath": "./data/materials",
+  "outputPath": "./data/output",
+  "logPath": "./logs",
+  "historyPath": "./data/history",
+  "defaultReportFormat": "html",
+  "debugMode": false,
+  "maxRemediationItems": 100,
+  "reviewType": "等级评审",
+  "reviewLevel": "三级甲等"
+}

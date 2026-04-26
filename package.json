@@ -1,0 +1,33 @@
+{
+  "name": "review-scoring-simulator",
+  "version": "1.0.0",
+  "description": "模拟等级评审专家现场检查逻辑，对科室提交材料做完整性评分，输出整改优先级清单（按评审失分概率排序）。",
+  "main": "dist/cli/runner.js",
+  "bin": {
+    "review-scoring": "dist/cli/runner.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\"",
+    "cli": "node dist/cli/runner.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.6.0",
+    "@typescript-eslint/eslint-plugin": "^8.59.0",
+    "@typescript-eslint/parser": "^8.59.0",
+    "eslint": "^10.2.1",
+    "jest": "^30.3.0",
+    "prettier": "^3.8.3",
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
